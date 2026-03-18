@@ -1,0 +1,13 @@
+Java is a high-level, class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible. It was originally developed by Sun Microsystems (now owned by Oracle Corporation) and released in 1995.
+
+Java allows developers to write code that can run on any device equipped with a Java Virtual Machine (JVM), making it platform-independent. It is widely used for building web applications, mobile applications (especially Android apps), enterprise software, and large systems development.
+
+Key features of Java include:
+- Platform independence (write once, run anywhere)
+- Object-oriented programming paradigm
+- Automatic memory management (garbage collection)
+- Strongly typed language
+- Multithreading capabilities
+- Rich standard library
+
+If you want, I can provide more detailed information or examples about Java.

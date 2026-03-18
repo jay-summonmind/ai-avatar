@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talking Avatar</title>
+    <link rel="stylesheet" href="/static/styles.css?v=6" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <h1>Talking Avatar Studio</h1>
+        <p>
+          Upload an image, ask a question, and get a fast spoken response.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="ask-form">
+          <label class="field">
+            <span>Upload image</span>
+            <input id="image-input" name="image" type="file" accept="image/*" required />
+          </label>
+
+          <label class="field">
+            <span>Your question</span>
+            <textarea id="question-input" name="question" rows="4" placeholder="Ask about the image..." required></textarea>
+          </label>
+
+          <button id="submit-btn" type="submit">Generate</button>
+        </form>
+
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="results">
+        <div class="card">
+          <h2>Preview</h2>
+          <img id="preview-image" alt="Preview" />
+        </div>
+        <div class="card">
+          <h2>Answer</h2>
+          <p id="answer-text">Waiting for a question.</p>
+          <audio id="audio-player" controls></audio>
+        </div>
+        <div class="card">
+          <h2>Video</h2>
+          <video id="video-player" controls playsinline></video>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js?v=6"></script>
+  </body>
+</html>

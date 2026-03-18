@@ -1,0 +1,11 @@
+Java is a high-level, class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible. It was originally developed by Sun Microsystems and released in 1995. Java is widely used for building enterprise-scale applications, mobile applications (especially Android apps), web servers, and application servers.
+
+Key features of Java include:
+
+1. Platform Independence: Java code is compiled into bytecode, which can run on any device equipped with a Java Virtual Machine (JVM).
+2. Object-Oriented: Java supports principles like inheritance, polymorphism, encapsulation, and abstraction.
+3. Robust and Secure: Strong memory management, exception handling, and security features.
+4. Multithreading: Java supports concurrent execution of two or more threads.
+5. Rich Standard Library: Includes packages for networking, data structures, graphical user interface (GUI), and more.
+
+Java has become one of the most popular programming languages used by developers worldwide.
